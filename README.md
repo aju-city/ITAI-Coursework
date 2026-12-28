@@ -14,6 +14,7 @@ The following machine learning models are implemented and compared:
 
 ## Project Structure
 
+```text
 ITAI-Coursework/
 │
 ├── data/
@@ -26,6 +27,7 @@ ITAI-Coursework/
 │   └── main.ipynb
 │
 └── README.md
+```
 
 ## Requirements
 
