@@ -37,9 +37,10 @@ The project uses Python 3 and the following libraries:
 - NumPy – Numerical operations.
 - Matplotlib – Data visualisation.
 - scikit-learn – Machine learning models, preprocessing and evaluation.
-Keras – Neural network development.
+- Keras – Neural network development.
 
-Note: All required libraries are imported within the Jupyter Notebook. They do not need to be imported manually. However, the libraries must already be installed in the Python environment before running the notebook.
+Note: The notebook also contains the necessary import statements.
+
 ## Installation and Setup
 
 1. Clone the repository
@@ -54,19 +55,13 @@ git clone https://github.com/aju-city/ITAI-Coursework.git
 cd ITAI-Coursework
 ```
 
-3. Install the required Python libraries
-   
-```text
-python -m pip install pandas numpy matplotlib seaborn scikit-learn lightgbm tensorflow pyarrow jupyter
-```
-
-4. Start Jupyter Notebook
+3. Start Jupyter Notebook
 
 ```text
 jupyter notebook
 ```
 
-5. Run the project
+4. Run the project
    
 ```text
 Open notebooks/main.ipynb and execute the notebook cells in order.
