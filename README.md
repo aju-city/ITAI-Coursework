@@ -31,15 +31,15 @@ ITAI-Coursework/
 
 ## Requirements
 
-The following software and Python libraries are required:
+The project uses Python 3 and the following libraries:
 
-- Python 3
-- Jupyter Notebook
-- pandas
-- NumPy
-- scikit-learn
-- TensorFlow
+- pandas – Data loading and manipulation.
+- NumPy – Numerical operations.
+- Matplotlib – Data visualisation.
+- scikit-learn – Machine learning models, preprocessing and evaluation.
+Keras – Neural network development.
 
+Note: All required libraries are imported within the Jupyter Notebook. They do not need to be imported manually. However, the libraries must already be installed in the Python environment before running the notebook.
 ## Installation and Setup
 
 1. Clone the repository
